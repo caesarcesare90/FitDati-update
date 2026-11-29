@@ -1,6 +1,6 @@
 {
-  "code": 21,
-  "name": "4.7.2",
+  "code": 22,
+  "name": "4.8",
   "apk": "FitDati.apk",
-  "notes": "Riconoscimento del cibo: l'app sceglie da sola i modelli Gemini disponibili per la tua chiave."
+  "notes": "Tema scuro: come il telefono, solo la sera (19-7), sempre chiaro o sempre scuro (Impostazioni › Aspetto). Collegamento al cloud, controllo dati e database spostati nelle Impostazioni."
 }
