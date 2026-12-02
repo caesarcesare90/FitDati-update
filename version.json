@@ -1,6 +1,6 @@
 {
-  "code": 22,
-  "name": "4.8",
+  "code": 23,
+  "name": "4.9",
   "apk": "FitDati.apk",
-  "notes": "Tema scuro: come il telefono, solo la sera (19-7), sempre chiaro o sempre scuro (Impostazioni › Aspetto). Collegamento al cloud, controllo dati e database spostati nelle Impostazioni."
+  "notes": "Tolta la scheda Salute: SpO2, respiri e temperatura notturna ora sono in Sonno; VO2 max e pressione in Cuore; peso e corpo in Cibo."
 }
